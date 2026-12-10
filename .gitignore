@@ -1,0 +1,10 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# Generated: rebuilt by scripts/build_models.py and scripts/ingest.py
+artifacts/
+eval/results/

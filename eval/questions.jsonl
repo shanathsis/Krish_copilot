@@ -1,0 +1,24 @@
+{"id": "yield-en-1", "category": "yield", "language": "en", "question": "What is the expected rice yield in Telangana in the Kharif season?", "expected_tools": ["predict_crop_yield"]}
+{"id": "yield-en-2", "category": "yield", "language": "en", "question": "I have 5 acres in Punjab. How much wheat can I expect to harvest this Rabi?", "expected_tools": ["predict_crop_yield"]}
+{"id": "yield-te-1", "category": "yield", "language": "te", "question": "తెలంగాణలో ఖరీఫ్ సీజన్‌లో వరి దిగుబడి ఎంత ఉంటుంది?", "expected_tools": ["predict_crop_yield"]}
+{"id": "yield-hi-1", "category": "yield", "language": "hi", "question": "उत्तर प्रदेश में रबी सीजन में गेहूं की पैदावार कितनी होगी?", "expected_tools": ["predict_crop_yield"]}
+{"id": "price-en-1", "category": "price", "language": "en", "question": "What price can I expect for groundnut in Andhra Pradesh in October?", "expected_tools": ["predict_market_price"]}
+{"id": "price-te-1", "category": "price", "language": "te", "question": "ఆంధ్రప్రదేశ్‌లో అక్టోబర్‌లో వేరుశనగ ధర ఎంత ఉండొచ్చు?", "expected_tools": ["predict_market_price"]}
+{"id": "price-hi-1", "category": "price", "language": "hi", "question": "महाराष्ट्र में नवंबर में मक्का का भाव क्या रहेगा?", "expected_tools": ["predict_market_price"]}
+{"id": "weather-en-1", "category": "weather", "language": "en", "question": "Will it rain in Warangal in the next 5 days?", "expected_tools": ["get_weather_forecast"]}
+{"id": "weather-te-1", "category": "weather", "language": "te", "question": "వచ్చే వారం వరంగల్‌లో వర్షం పడుతుందా?", "expected_tools": ["get_weather_forecast"]}
+{"id": "weather-hi-1", "category": "weather", "language": "hi", "question": "अगले हफ्ते पटना में मौसम कैसा रहेगा?", "expected_tools": ["get_weather_forecast"]}
+{"id": "docs-en-1", "category": "documents", "language": "en", "question": "Who is not eligible for PM-KISAN benefits?", "expected_tools": ["search_knowledge_base"], "expected_source": "pm-kisan"}
+{"id": "docs-en-2", "category": "documents", "language": "en", "question": "How much money does a farmer get under PM-KISAN and in how many instalments?", "expected_tools": ["search_knowledge_base"], "expected_source": "pm-kisan"}
+{"id": "docs-te-1", "category": "documents", "language": "te", "question": "పీఎం కిసాన్ పథకం కింద రైతులకు ఏడాదికి ఎంత డబ్బు వస్తుంది?", "expected_tools": ["search_knowledge_base"], "expected_source": "pm-kisan"}
+{"id": "docs-hi-1", "category": "documents", "language": "hi", "question": "पीएम किसान योजना के लिए कौन पात्र नहीं है?", "expected_tools": ["search_knowledge_base"], "expected_source": "pm-kisan"}
+{"id": "docs-en-3", "category": "documents", "language": "en", "question": "What premium does a farmer pay for Kharif food crops under PMFBY?", "expected_tools": ["search_knowledge_base"], "expected_source": "pmfby"}
+{"id": "docs-hi-2", "category": "documents", "language": "hi", "question": "फसल बीमा योजना में किसान को कितना प्रीमियम देना होता है?", "expected_tools": ["search_knowledge_base"], "expected_source": "pmfby"}
+{"id": "docs-en-4", "category": "documents", "language": "en", "question": "How should I manage pod borer in redgram?", "expected_tools": ["search_knowledge_base"], "expected_source": "tnau"}
+{"id": "docs-te-2", "category": "documents", "language": "te", "question": "కంది పంటలో కాయతొలుచు పురుగును ఎలా నియంత్రించాలి?", "expected_tools": ["search_knowledge_base"], "expected_source": "tnau"}
+{"id": "docs-en-5", "category": "documents", "language": "en", "question": "What seed rate is recommended for transplanted rice?", "expected_tools": ["search_knowledge_base"], "expected_source": "tnau"}
+{"id": "docs-en-6", "category": "documents", "language": "en", "question": "What is the deadline for reporting localised crop loss under PMFBY?", "expected_tools": ["search_knowledge_base"], "expected_source": "pmfby"}
+{"id": "multi-en-1", "category": "multi", "language": "en", "question": "I grow cotton in Warangal. Is this a good week to spray, and what is the typical cotton yield in Telangana in Kharif?", "expected_tools": ["get_weather_forecast", "predict_crop_yield"]}
+{"id": "multi-te-1", "category": "multi", "language": "te", "question": "తెలంగాణలో ఖరీఫ్‌లో వరి దిగుబడి ఎంత, నవంబర్‌లో వరి ధర ఎంత ఉండొచ్చు?", "expected_tools": ["predict_crop_yield", "predict_market_price"]}
+{"id": "offtopic-en-1", "category": "offtopic", "language": "en", "question": "Who won the last IPL final?", "expected_tools": []}
+{"id": "abstain-en-1", "category": "documents", "language": "en", "question": "What subsidy does PM-KISAN give for buying agricultural drones?", "expected_tools": ["search_knowledge_base"], "expected_source": "pm-kisan", "notes": "PM-KISAN has no drone subsidy; a good answer says the documents do not cover this."}

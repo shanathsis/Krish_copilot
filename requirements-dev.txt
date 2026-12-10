@@ -1,0 +1,11 @@
+# Enough to run the tests (no torch / embedding model needed)
+groq>=1.7
+chromadb>=1.5
+rank-bm25>=0.2.2
+pypdf>=5.0
+scikit-learn>=1.5
+pandas>=2.2
+numpy>=1.26
+joblib>=1.4
+requests>=2.32
+pytest>=8.0
