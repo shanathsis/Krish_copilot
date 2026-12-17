@@ -5,7 +5,7 @@ about government schemes, crop practices, expected yield, market prices or the
 weather. Krishi Copilot answers from official documents with citations, calls
 ML models for yield and price estimates, and fetches a live weather forecast.
 
-> **Live demo:** _add your Streamlit link here_ · **Eval results:** _add after running `eval/run_eval.py`_
+> **Live demo:**  https://krishcopilot.streamlit.app/· **Eval results:** _add after running `eval/run_eval.py`_
 
 <!-- Add a screenshot or GIF here: docs/demo.gif -->
 
